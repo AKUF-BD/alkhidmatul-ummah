@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#116149">
+  <meta name="description" content="আল খিদমাতুল উম্মাহ ফাউন্ডেশন — মানবতার সেবায়, মানুষের পাশে।">
+  <title>আল খিদমাতুল উম্মাহ ফাউন্ডেশন</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">আ</span><span>আল খিদমাতুল উম্মাহ ফাউন্ডেশন<small>মানবতার সেবায়, মানুষের পাশে</small></span></a>
+  <button class="menu-toggle" aria-label="মেনু খুলুন" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav><a href="#about">আমাদের সম্পর্কে</a><a href="#donors">রক্তদাতা</a><a href="#history">রক্তদান ইতিহাস</a><a href="#volunteers">স্বেচ্ছাসেবী</a><a href="#gallery">গ্যালারি</a><a class="nav-cta" href="#register">রক্তদাতা হোন</a></nav>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="hero-copy"><span class="eyebrow">একটি মানবিক উদ্যোগ</span><h1>মানবতার সেবায়<br><em>আমরা একসাথে</em></h1>
+      <p>রক্তদাতা, স্বেচ্ছাসেবী ও মানবিক মানুষদের এক প্ল্যাটফর্মে যুক্ত করার প্রয়াস। আপনার সামান্য সহযোগিতাও কারও জন্য বড় আশার কারণ হতে পারে।</p>
+      <div class="hero-actions"><a class="btn btn-light" href="#register">রক্তদাতা হিসেবে নিবন্ধন</a><a class="btn btn-outline" href="#about">আমাদের সম্পর্কে</a></div>
+    </div>
+    <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="heart">♥</div><div class="hero-note"><b>মানবতার বন্ধন</b><span>সেবা • সহমর্মিতা • স্বেচ্ছাসেবী</span></div></div>
+  </section>
+  <section class="stats wrap"><div><b>রক্তদাতা</b><strong id="donor-count">—</strong><small>অনুমতিপ্রাপ্ত প্রোফাইল</small></div><div><b>রক্তদান</b><strong id="history-count">—</strong><small>নথিভুক্ত কার্যক্রম</small></div><div><b>স্বেচ্ছাসেবী</b><strong id="volunteer-count">—</strong><small>সদস্য পরিচিতি</small></div></section>
+  <section id="about" class="section wrap"><div class="section-heading"><span class="eyebrow">আমাদের পরিচয়</span><h2>আল খিদমাতুল উম্মাহ ফাউন্ডেশন</h2><p>মানবিক মূল্যবোধ, পারস্পরিক সহযোগিতা ও স্বেচ্ছাসেবার চেতনায় পরিচালিত একটি উদ্যোগ।</p></div><div class="about-grid"><div class="about-card"><span class="round-icon">♡</span><h3>আমাদের লক্ষ্য</h3><p>জরুরি সময়ে রক্তদাতা ও সহায়তাপ্রার্থীদের মধ্যে যোগাযোগ সহজ করা এবং স্বেচ্ছাসেবামূলক কাজকে উৎসাহিত করা।</p></div><div class="about-card"><span class="round-icon">✦</span><h3>আমাদের অঙ্গীকার</h3><p>সম্মান, স্বচ্ছতা, গোপনীয়তা ও মানবিক দায়িত্ববোধ বজায় রেখে কাজ করা।</p></div><div class="about-card"><span class="round-icon">♧</span><h3>আমাদের কার্যক্রম</h3><p>রক্তদাতা সংযোগ, রক্তদান কার্যক্রমের নথি, সদস্য পরিচিতি ও সামাজিক সহায়তা।</p></div></div></section>
+  <section id="register" class="section soft"><div class="wrap form-layout"><div><span class="eyebrow">মানবিক উদ্যোগে যুক্ত হোন</span><h2>রক্তদাতা হিসেবে নিবন্ধন করুন</h2><p>আপনার তথ্য প্রথমে প্রশাসকের কাছে যাবে। আপনার স্পষ্ট অনুমতি ছাড়া ফোন নম্বর বা ব্যক্তিগত তথ্য প্রকাশ করা হবে না।</p><div class="privacy-note">🔒 আপনার তথ্য নিরাপদে সংরক্ষণের জন্য প্রয়োজনীয় তথ্যই চাওয়া হচ্ছে। রক্তদান করার উপযুক্ততা চিকিৎসক/রক্তব্যাংক নির্ধারণ করবেন।</div></div>
+  <form id="donor-form" class="panel"><label>পূর্ণ নাম<input name="name" required maxlength="80" placeholder="আপনার নাম"></label><div class="two"><label>রক্তের গ্রুপ<select name="blood_group" required><option value="">নির্বাচন করুন</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option></select></label><label>জেলা<input name="district" required maxlength="60" placeholder="যেমন: বাগেরহাট"></label></div><label>উপজেলা/এলাকা<input name="area" required maxlength="100" placeholder="যেমন: রামপাল"></label><label>মোবাইল নম্বর<input name="phone" required inputmode="tel" maxlength="20" placeholder="যোগাযোগ নম্বর"></label><label class="check"><input type="checkbox" name="public_consent"> আমার নাম, রক্তের গ্রুপ ও এলাকা জনসমক্ষে দেখাতে সম্মতি দিচ্ছি।</label><label class="check"><input type="checkbox" required> আমি নিশ্চিত করছি যে তথ্যগুলো আমার নিজের এবং নিবন্ধনের জন্য সম্মতি দিচ্ছি।</label><button class="btn btn-primary" type="submit">নিবন্ধন জমা দিন</button><p id="donor-message" class="form-message" role="status"></p></form></div></section>
+  <section id="donors" class="section wrap"><div class="section-heading"><span class="eyebrow">সহযোগিতার নেটওয়ার্ক</span><h2>অনুমতিপ্রাপ্ত রক্তদাতা</h2><p>শুধুমাত্র প্রকাশ্যে দেখানোর সম্মতি দেওয়া এবং প্রশাসক কর্তৃক অনুমোদিত প্রোফাইল এখানে দেখানো হবে।</p></div><div id="donor-list" class="cards"><p class="muted">তথ্য লোড হচ্ছে…</p></div></section>
+  <section id="history" class="section soft"><div class="wrap"><div class="section-heading"><span class="eyebrow">আমাদের কার্যক্রম</span><h2>রক্তদানের ইতিহাস</h2><p>সংগঠনের নথিভুক্ত রক্তদান কার্যক্রমের নির্বাচিত তথ্য।</p></div><div id="history-list" class="history-list"><p class="muted">তথ্য লোড হচ্ছে…</p></div></div></section>
+  <section id="volunteers" class="section wrap"><div class="section-heading"><span class="eyebrow">আমাদের শক্তি</span><h2>স্বেচ্ছাসেবী সদস্য</h2><p>মানবিক কাজে যুক্ত সদস্যদের পরিচিতি।</p></div><div id="volunteer-list" class="cards"><p class="muted">তথ্য লোড হচ্ছে…</p></div></section>
+  <section id="gallery" class="section soft"><div class="wrap"><div class="section-heading"><span class="eyebrow">স্মৃতির পাতায়</span><h2>ছবি ও গ্যালারি</h2><p>আমাদের কার্যক্রমের ছবি এখানে যুক্ত হবে।</p></div><div id="gallery-list" class="gallery-grid"><p class="muted">এখনো কোনো ছবি প্রকাশ করা হয়নি।</p></div></div></section>
+  <section class="contact wrap"><div><span class="eyebrow">যোগাযোগ</span><h2>মানবিক কাজে পাশে থাকুন</h2><p>রক্তের জরুরি প্রয়োজনে স্থানীয় হাসপাতাল/রক্তব্যাংকের সঙ্গেও যোগাযোগ করুন। ওয়েবসাইটের তথ্য একমাত্র ভরসা হিসেবে ব্যবহার করবেন না।</p></div><a class="btn btn-primary" href="#register">নিবন্ধন করুন</a></section>
+</main>
+<footer><div class="wrap footer-inner"><div><b>আল খিদমাতুল উম্মাহ ফাউন্ডেশন</b><p>মানবতার সেবায়, মানুষের পাশে।</p></div><a href="/admin.html">অ্যাডমিন লগইন</a><small>© <span id="year"></span> আল খিদমাতুল উম্মাহ ফাউন্ডেশন</small></div></footer>
+<script src="/app.js"></script>
+</body></html>
